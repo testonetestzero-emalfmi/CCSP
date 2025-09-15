@@ -1,0 +1,120 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.quiz-container {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 600px;
+    padding: 20px;
+}
+
+.score-container {
+    text-align: right;
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+
+#correct-score {
+    color: green;
+}
+
+#incorrect-score {
+    color: red;
+}
+
+.question-container {
+    margin-bottom: 20px;
+}
+
+#question-text {
+    font-size: 1.5em;
+    margin-bottom: 20px;
+}
+
+.options-container .option {
+    background: #e7e7e7;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 10px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.options-container .option:hover {
+    background: #d7d7d7;
+}
+
+.options-container .option.selected {
+    background-color: #cce5ff;
+    border-color: #b8daff;
+}
+
+.options-container .option.correct {
+    background-color: #d4edda;
+    border-color: #c3e6cb;
+}
+
+.options-container .option.incorrect {
+    background-color: #f8d7da;
+    border-color: #f5c6cb;
+}
+
+.feedback-container {
+    margin-top: 15px;
+    font-size: 1.1em;
+    font-weight: bold;
+}
+
+.feedback-container .correct-feedback {
+    color: #155724;
+}
+
+.feedback-container .incorrect-feedback {
+    color: #721c24;
+}
+
+.navigation-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.navigation-container button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+}
+
+.navigation-container button:hover {
+    background-color: #0056b3;
+}
+
+.navigation-container button:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+}
+
+.summary-container {
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    .quiz-container {
+        width: 100%;
+        height: 100%;
+        border-radius: 0;
+    }
+}
